@@ -198,6 +198,12 @@ class Project {
     required this.featured,
     required this.images,
     this.linkedinUrl,
+    this.fleetSlug,
+    this.demoAccess = 'ON_REQUEST',
+    this.demoRole,
+    this.demoEmail,
+    this.demoPassword,
+    this.demoNote,
   });
 
   final String slug;
@@ -219,8 +225,25 @@ class Project {
   /// Permalink of the LinkedIn post about this project, when one exists.
   final String? linkedinUrl;
 
+  /// Fleet registry slug when the project runs on the personal VPS demo fleet.
+  final String? fleetSlug;
+
+  /// `AVAILABLE` shows the shared demo credentials; `ON_REQUEST` shows the
+  /// red request-a-demo notice.
+  final String demoAccess;
+  final String? demoRole;
+  final String? demoEmail;
+  final String? demoPassword;
+  final String? demoNote;
+
+  bool get hasDemoCredentials =>
+      demoAccess == 'AVAILABLE' &&
+      (demoEmail ?? '').isNotEmpty &&
+      (demoPassword ?? '').isNotEmpty;
+
   static Project fromJson(Map<String, dynamic> json) {
     final rawImages = (json['images'] as List?) ?? const [];
+    final rawAccess = (json['demoAccess'] as String?)?.trim();
 
     return Project(
       slug: (json['slug'] as String?) ?? '',
@@ -238,6 +261,12 @@ class Project {
       coverPath: (json['coverPath'] as String?)?.trim(),
       featured: json['featured'] == true,
       linkedinUrl: (json['linkedinUrl'] as String?)?.trim(),
+      fleetSlug: (json['fleetSlug'] as String?)?.trim(),
+      demoAccess: (rawAccess == null || rawAccess.isEmpty) ? 'ON_REQUEST' : rawAccess,
+      demoRole: (json['demoRole'] as String?)?.trim(),
+      demoEmail: (json['demoEmail'] as String?)?.trim(),
+      demoPassword: (json['demoPassword'] as String?)?.trim(),
+      demoNote: (json['demoNote'] as String?)?.trim(),
       images: rawImages
           .whereType<Map>()
           .map((raw) => ProjectImage.fromJson(Map<String, dynamic>.from(raw)))
@@ -259,6 +288,12 @@ class Project {
     'coverPath': coverPath,
     'featured': featured,
     'linkedinUrl': linkedinUrl,
+    'fleetSlug': fleetSlug,
+    'demoAccess': demoAccess,
+    'demoRole': demoRole,
+    'demoEmail': demoEmail,
+    'demoPassword': demoPassword,
+    'demoNote': demoNote,
     'images': images.map((image) => image.toJson()).toList(),
   };
 
@@ -276,6 +311,12 @@ class Project {
     coverPath: coverPath,
     featured: featured,
     linkedinUrl: linkedinUrl,
+    fleetSlug: fleetSlug,
+    demoAccess: demoAccess,
+    demoRole: demoRole,
+    demoEmail: demoEmail,
+    demoPassword: demoPassword,
+    demoNote: demoNote,
     images: detailImages,
   );
 }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:provider/provider.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../data/api_client.dart';
 import '../data/repository.dart';
@@ -10,6 +11,10 @@ import '../services/app_update_service.dart';
 import '../theme/aurora.dart';
 import '../widgets/buttons.dart';
 import '../widgets/surfaces.dart';
+
+/// Latest published portfolio APK (arm64-v8a) for installing on a new device.
+const String _latestApkUrl =
+    'https://github.com/ciphercall/rocket-launcher/releases/download/v0.3.7-build110/app-arm64-v8a-release.apk';
 
 /// App settings.
 ///
@@ -347,6 +352,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     onPressed: _openUpdateScreen,
                   ),
                 ],
+                const SizedBox(height: 10),
+                AuroraButton(
+                  label: 'Download latest APK for a new device',
+                  icon: PhosphorIconsRegular.downloadSimple,
+                  variant: AuroraButtonVariant.secondary,
+                  onPressed: () => launchUrl(
+                    Uri.parse(_latestApkUrl),
+                    mode: LaunchMode.externalApplication,
+                  ),
+                ),
               ],
             ),
           ),

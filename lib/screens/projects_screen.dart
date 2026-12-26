@@ -223,10 +223,16 @@ class _ProjectCard extends StatelessWidget {
           Row(
             children: [
               Expanded(child: Text(project.title, style: Aurora.display(15.5))),
-              if (project.featured)
+              if (project.featured && !project.hasDemoCredentials)
                 const AuroraChip(
                   'Featured',
                   icon: PhosphorIconsRegular.star,
+                  accent: true,
+                ),
+              if (project.hasDemoCredentials)
+                const AuroraChip(
+                  'Live demo',
+                  icon: PhosphorIconsRegular.key,
                   accent: true,
                 ),
             ],

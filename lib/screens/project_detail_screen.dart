@@ -1,5 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:provider/provider.dart';
@@ -152,6 +153,8 @@ class _ProjectDetailScreenState extends State<ProjectDetailScreen> {
                   ],
                 ),
               ),
+              const SizedBox(height: 16),
+              _ProjectDemoAccess(project: project),
               const SizedBox(height: 22),
               if (project.body.isNotEmpty)
                 RichBody(project.body)
@@ -256,6 +259,156 @@ class _ProjectDetailScreenState extends State<ProjectDetailScreen> {
         startIndex: startIndex,
         api: api,
         slug: slug,
+      ),
+    );
+  }
+}
+
+class _ProjectDemoAccess extends StatefulWidget {
+  const _ProjectDemoAccess({required this.project});
+
+  final Project project;
+
+  @override
+  State<_ProjectDemoAccess> createState() => _ProjectDemoAccessState();
+}
+
+class _ProjectDemoAccessState extends State<_ProjectDemoAccess> {
+  String? _copied;
+
+  Future<void> _copy(String value, String key) async {
+    await Clipboard.setData(ClipboardData(text: value));
+    if (!mounted) return;
+    setState(() => _copied = key);
+    Future<void>.delayed(const Duration(seconds: 2), () {
+      if (mounted && _copied == key) setState(() => _copied = null);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final project = widget.project;
+    final email = (project.demoEmail ?? '').trim();
+    final password = (project.demoPassword ?? '').trim();
+
+    if (project.demoAccess == 'AVAILABLE' && email.isNotEmpty && password.isNotEmpty) {
+      return GlassPanel(
+        gradientEdge: true,
+        padding: const EdgeInsets.all(Aurora.cardPadding),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                const Icon(PhosphorIconsRegular.key, size: 16, color: Aurora.teal),
+                const SizedBox(width: 9),
+                Expanded(child: Text('Live demo access', style: Aurora.label())),
+                if ((project.demoRole ?? '').isNotEmpty)
+                  AuroraChip(
+                    project.demoRole!,
+                    icon: PhosphorIconsRegular.shieldCheck,
+                    accent: true,
+                  ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            Text(
+              'Try ${project.title} with super-admin rights',
+              style: Aurora.body(15, weight: 600, color: Aurora.ink),
+            ),
+            const SizedBox(height: 12),
+            _credentialRow('Email', email, 'email'),
+            const SizedBox(height: 8),
+            _credentialRow('Password', password, 'password'),
+            if ((project.demoNote ?? '').isNotEmpty) ...[
+              const SizedBox(height: 10),
+              Text(project.demoNote!, style: Aurora.body(12.5, color: Aurora.muted)),
+            ],
+            if ((project.liveUrl ?? '').isNotEmpty) ...[
+              const SizedBox(height: 14),
+              AuroraButton(
+                label: 'Open live demo',
+                icon: PhosphorIconsRegular.arrowSquareOut,
+                onPressed: () => launchUrl(
+                  Uri.parse(project.liveUrl!),
+                  mode: LaunchMode.externalApplication,
+                ),
+              ),
+            ],
+          ],
+        ),
+      );
+    }
+
+    return GlassPanel(
+      padding: const EdgeInsets.all(Aurora.cardPadding),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              const Icon(PhosphorIconsRegular.warning, size: 16, color: Aurora.rose),
+              const SizedBox(width: 9),
+              Expanded(
+                child: Text('Demo on request', style: Aurora.label(color: Aurora.rose)),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Text(
+            '${project.title} is not running as a public demo yet',
+            style: Aurora.body(15, weight: 600, color: Aurora.ink),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            'There are no self-serve demo credentials for this project right now. '
+            'Want a guided walkthrough? Request a demo from the contact page — '
+            'reach me directly via WhatsApp, Messenger, email, phone or LinkedIn.',
+            style: Aurora.body(12.5, color: Aurora.muted),
+          ),
+          const SizedBox(height: 12),
+          AuroraButton(
+            label: 'Request a demo',
+            icon: PhosphorIconsRegular.arrowRight,
+            onPressed: () => context.go('/contact'),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _credentialRow(String label, String value, String key) {
+    final copied = _copied == key;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+      decoration: BoxDecoration(
+        color: Aurora.canvas2,
+        borderRadius: BorderRadius.circular(Aurora.radiusControl),
+        border: Border.all(color: Aurora.line),
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(label, style: Aurora.label()),
+                const SizedBox(height: 2),
+                SelectableText(
+                  value,
+                  style: Aurora.body(13, color: Aurora.ink).copyWith(fontFamily: 'monospace'),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 8),
+          AuroraButton(
+            label: copied ? 'Copied' : 'Copy',
+            icon: copied ? PhosphorIconsRegular.check : PhosphorIconsRegular.copy,
+            variant: AuroraButtonVariant.secondary,
+            onPressed: () => _copy(value, key),
+          ),
+        ],
       ),
     );
   }
