@@ -1,9 +1,9 @@
 {
  "profile": {
   "fullName": "Gazi Monir-Uz-Zaman",
-  "headline": "Senior Full-Stack Software Engineer (9+ Yrs) · Project Manager | PHP/Laravel · React/Next.js · Node.js · PostgreSQL · Docker | Shipping Production SaaS & Enterprise Apps",
-  "subheadline": "9+ years building web, mobile and industrial systems — ERP, HRM, supply chain, e-commerce and SCADA.",
-  "summary": "Senior full-stack software engineer with 9+ years of experience building web and mobile applications for businesses. I specialize in Laravel & PHP (bug fixes, APIs, e-commerce, ERP modules), React (admin dashboards, SPAs, frontend integration), Flutter (Android apps with Laravel/REST backends), and Node.js (REST APIs and real-time features). I have delivered production systems including multi-vendor e-commerce, food delivery platforms, inventory/ERP tools, live chat (WebRTC), and enterprise HRM & supply chain software. I deliver clean maintainable code, fast replies, clear updates, and on-time delivery.",
+  "headline": "Senior Full-Stack Software Engineer (9.5+ Yrs) · Project Manager | PHP/Laravel · React/Next.js · Node.js · PostgreSQL · Docker | Shipping Production SaaS & Enterprise Apps",
+  "subheadline": "9.5+ years building web, mobile and industrial systems — ERP, HRM, supply chain, transport, e-commerce and SCADA.",
+  "summary": "Senior full-stack software engineer with 9.5+ years of experience building web and mobile applications for businesses. I specialize in Laravel & PHP (APIs, e-commerce, ERP modules), React (admin dashboards, SPAs, frontend integration), Flutter (Android apps with Laravel/REST backends), and Node.js (REST APIs and real-time features). I have delivered production systems including enterprise HRM, supply chain and transport ERP platforms, hospital management, industrial SCADA/BMS dashboards, AI invoice matching, multi-vendor e-commerce, food delivery, inventory/ERP tools, live chat (WebRTC), and containerised Docker deployments with live demos on a personal VPS. I deliver clean maintainable code, fast replies, clear updates, and on-time delivery.",
   "location": "Dhaka, Bangladesh",
   "email": "ciphercall@gmail.com",
   "phone": "+8801710272659",
@@ -12,7 +12,7 @@
   "githubUrl": "https://github.com/ciphercall",
   "facebookUrl": "https://facebook.com/apufirestl",
   "messengerUsername": "apufirestl",
-  "websiteUrl": "",
+  "websiteUrl": "https://gazi.ciphercall.dev",
   "avatarPath": "/media/profile/2026/10/e81f9724-6d5c-4d70-b1dd-23e449a5c1c7.webp",
   "links": {
    "whatsapp": "https://wa.me/8801710272659?text=Hi%20Gazi!%20I%20found%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20project.",
@@ -22,7 +22,7 @@
    "phone": "tel:+8801710272659",
    "github": "https://github.com/ciphercall",
    "facebook": "https://facebook.com/apufirestl",
-   "website": null
+   "website": "https://gazi.ciphercall.dev"
   }
  },
  "experiences": [
@@ -270,6 +270,7 @@
    ],
    "coverPath": "/media/projects/seed/peoples-erp/main.webp",
    "featured": true,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": [
     {
@@ -425,6 +426,7 @@
    ],
    "coverPath": "/media/projects/seed/swop/main.webp",
    "featured": true,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -516,6 +518,7 @@
    ],
    "coverPath": "/media/projects/seed/glamourglow-inventory-ocr/main.webp",
    "featured": true,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -589,6 +592,7 @@
    ],
    "coverPath": "/media/projects/seed/employee-attendance-app/main.webp",
    "featured": true,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -676,6 +680,7 @@
    ],
    "coverPath": "/media/projects/seed/dropship-marketplace/storefront.webp",
    "featured": true,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -810,6 +815,7 @@
    ],
    "coverPath": "/media/projects/seed/pphl-supply-chain/main.webp",
    "featured": true,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": [
     {
@@ -982,6 +988,7 @@
    ],
    "coverPath": "/media/projects/seed/hms-hospital/main.webp",
    "featured": true,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": [
     {
@@ -1238,6 +1245,7 @@
    ],
    "coverPath": "/media/projects/seed/scada-ems/main.webp",
    "featured": true,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": [
     {
@@ -1466,6 +1474,7 @@
    ],
    "coverPath": "/media/projects/seed/nuvista-inspection/main.webp",
    "featured": true,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -1581,6 +1590,7 @@
    ],
    "coverPath": "/media/projects/seed/ai-invoice-po/main.webp",
    "featured": true,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": [
     {
@@ -1638,6 +1648,7 @@
    ],
    "coverPath": "/media/projects/seed/weight-scale-connector/main.webp",
    "featured": true,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -1750,6 +1761,7 @@
    ],
    "coverPath": "/media/projects/seed/live-chat-application/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -1799,6 +1811,7 @@
    ],
    "coverPath": "/media/projects/seed/anazbd-multivendor-ecommerce/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -1890,6 +1903,7 @@
    ],
    "coverPath": "/media/projects/seed/sales-accounting-erp/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -1987,6 +2001,7 @@
    ],
    "coverPath": "/media/projects/seed/callbien-food-delivery/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2057,6 +2072,7 @@
    ],
    "coverPath": "/media/projects/seed/the-furniture-singapore/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2144,6 +2160,7 @@
    ],
    "coverPath": "/media/projects/seed/siemens-plc-1214c/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2214,6 +2231,7 @@
    ],
    "coverPath": "/media/projects/seed/pphl-farm-hatchery/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2250,6 +2268,7 @@
    ],
    "coverPath": "/media/projects/seed/cinematic-video-engine/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2301,6 +2320,7 @@
    ],
    "coverPath": "/media/projects/seed/workflow-video-studio/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2386,6 +2406,7 @@
    ],
    "coverPath": "/media/projects/seed/pharma-qc-inspector/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2437,6 +2458,7 @@
    ],
    "coverPath": "/media/projects/seed/hvac-bms/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2557,6 +2579,7 @@
    ],
    "coverPath": "/media/projects/seed/dental-tooth-segmenter/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2606,6 +2629,7 @@
    ],
    "coverPath": "/media/projects/seed/fishmeaqua/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2696,6 +2720,7 @@
    ],
    "coverPath": "/media/projects/seed/floating-print/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2753,6 +2778,7 @@
    ],
    "coverPath": "/media/projects/seed/dxg-agency/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2829,6 +2855,7 @@
    ],
    "coverPath": "/media/projects/seed/on-demand-gatekeeper/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2884,6 +2911,7 @@
    ],
    "coverPath": "/media/projects/seed/rocket-launcher-ota/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -2941,6 +2969,7 @@
    ],
    "coverPath": "/media/projects/seed/pphl-accounts-erp/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -3060,6 +3089,7 @@
    ],
    "coverPath": "/media/projects/seed/scm-data-migration/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -3110,6 +3140,7 @@
    ],
    "coverPath": "/media/projects/seed/zkteco-attendance/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -3228,6 +3259,7 @@
    ],
    "coverPath": "/media/projects/seed/gazi-portfolio-companion-app/main.webp",
    "featured": false,
+   "cvSelected": false,
    "linkedinUrl": null,
    "images": [
     {
@@ -3327,6 +3359,7 @@
    ],
    "coverPath": null,
    "featured": false,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": []
   },
@@ -3336,7 +3369,7 @@
    "summary": "A mobile-first farm management web application covering farms, sheds, batches, mortality, stock, purchases, sales, finance, payroll and bird collections — built with Laravel 13, Inertia and React, and live on the VPS.",
    "body": "",
    "role": "Full-Stack Developer",
-   "client": null,
+   "client": "People's Poultry & Hatchery Limited",
    "year": 2026,
    "liveUrl": "https://khamari.ciphercall.dev",
    "repoUrl": "https://github.com/ciphercall/khamari",
@@ -3357,6 +3390,7 @@
    ],
    "coverPath": null,
    "featured": false,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": []
   },
@@ -3366,7 +3400,7 @@
    "summary": "A full transport-operations ERP — fleet register, trip sheets, fuel issues, workshop maintenance, parts stock and GPS dashboards — wired into the group's HRM and supply-chain systems.",
    "body": "",
    "role": "Full-Stack Developer",
-   "client": "Peoples Poultry & Hatchery Ltd.",
+   "client": "People's Poultry & Hatchery Limited",
    "year": 2026,
    "liveUrl": "https://transport.ciphercall.dev",
    "repoUrl": null,
@@ -3389,6 +3423,7 @@
    ],
    "coverPath": null,
    "featured": false,
+   "cvSelected": true,
    "linkedinUrl": null,
    "images": []
   }
@@ -3458,6 +3493,6 @@
   }
  ],
  "posts": [],
- "contentHash": "1ff3c94c4a85748e5bbb567ed90ad11148fb80f210e9af90d439684b7ce3485d",
- "fetchedAt": "2026-12-27T05:08:22.373Z"
+ "contentHash": "c578a4d40cf3439f84a20321c191a6d044b10b2efcb7e9086feaa20fa14feed6",
+ "fetchedAt": "2026-12-27T06:05:12.790Z"
 }
