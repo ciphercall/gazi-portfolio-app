@@ -3359,6 +3359,38 @@
    "featured": false,
    "linkedinUrl": null,
    "images": []
+  },
+  {
+   "slug": "transport",
+   "title": "Transport Management ERP",
+   "summary": "A full transport-operations ERP — fleet register, trip sheets, fuel issues, workshop maintenance, parts stock and GPS dashboards — wired into the group's HRM and supply-chain systems.",
+   "body": "",
+   "role": "Full-Stack Developer",
+   "client": "Peoples Poultry & Hatchery Ltd.",
+   "year": 2026,
+   "liveUrl": "https://transport.ciphercall.dev",
+   "repoUrl": null,
+   "fleetSlug": "transport",
+   "demoAccess": "AVAILABLE",
+   "demoRole": "Super Admin",
+   "demoEmail": "demo.admin@transport.local",
+   "demoPassword": "Demo@12345",
+   "demoNote": "Super-admin access on the live Transport ERP demo — vehicles, trips, workshop and stock data are pre-seeded.",
+   "techStack": [
+    "Laravel 10",
+    "PHP 8.3",
+    "PostgreSQL",
+    "JWT",
+    "React",
+    "Vite",
+    "Redux Toolkit",
+    "Tailwind CSS",
+    "Docker"
+   ],
+   "coverPath": null,
+   "featured": false,
+   "linkedinUrl": null,
+   "images": []
   }
  ],
  "skillGroups": [
@@ -3426,6 +3458,6 @@
   }
  ],
  "posts": [],
- "contentHash": "a89314307f9d714f01630b9dd31366913879f02993fdaaae7547a70e3e33e909",
- "fetchedAt": "2026-12-26T08:12:28.946Z"
+ "contentHash": "1ff3c94c4a85748e5bbb567ed90ad11148fb80f210e9af90d439684b7ce3485d",
+ "fetchedAt": "2026-12-27T05:08:22.373Z"
 }

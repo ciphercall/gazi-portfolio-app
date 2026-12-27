@@ -14,7 +14,7 @@ import '../widgets/surfaces.dart';
 
 /// Latest published portfolio APK (arm64-v8a) for installing on a new device.
 const String _latestApkUrl =
-    'https://github.com/ciphercall/rocket-launcher/releases/download/v0.3.7-build110/app-arm64-v8a-release.apk';
+    'https://github.com/ciphercall/rocket-launcher/releases/download/v0.3.8-build111/app-arm64-v8a-release.apk';
 
 /// App settings.
 ///
