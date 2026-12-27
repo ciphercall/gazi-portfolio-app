@@ -396,11 +396,15 @@ class CvInfo {
     required this.designedPhoto,
     required this.atsPhoto,
     required this.atsNote,
+    this.showHighlights = true,
   });
 
   final bool designedPhoto;
   final bool atsPhoto;
   final String atsNote;
+
+  /// Whether the server prints the Portfolio & Live Demos highlight panel.
+  final bool showHighlights;
 
   static const CvInfo fallback = CvInfo(
     designedPhoto: true,
@@ -416,6 +420,8 @@ class CvInfo {
     return CvInfo(
       designedPhoto: designed['photo'] as bool? ?? true,
       atsPhoto: ats['photo'] as bool? ?? false,
+      showHighlights:
+          designed['highlights'] as bool? ?? ats['highlights'] as bool? ?? true,
       atsNote: (notes['ats'] as String?) ?? fallback.atsNote,
     );
   }

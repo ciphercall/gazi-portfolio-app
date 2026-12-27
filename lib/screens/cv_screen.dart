@@ -71,15 +71,17 @@ class _CvScreenState extends State<CvScreen> {
 
             _VariantPanel(
               kind: 'designed',
-              title: 'Designed / colorized',
+              title: 'Designed / print-friendly',
               icon: PhosphorIconsRegular.paintBrushBroad,
               description:
-                  'The portfolio itself, printed to A4: the same colours, layout and typography you see on the site. This is the version to send when a person will read it.',
+                  'A light, printer-friendly A4 portfolio CV with subtle tech shapes and the same typography you see on the site. This is the version to send when a person will read it.',
               points: [
-                'Aurora palette with a measured, page-filled layout',
+                'White paper with pale tech shapes, safe for black-and-white printers',
                 _info.designedPhoto
                     ? 'The same portrait the site and the CV page show'
                     : 'Portrait currently switched off in the admin panel',
+                if (_info.showHighlights)
+                  'Portfolio, GitHub and LinkedIn highlighted at the top',
                 'Use for direct applications and introductions',
               ],
             ),
@@ -89,10 +91,12 @@ class _CvScreenState extends State<CvScreen> {
               title: 'ATS-friendly',
               icon: PhosphorIconsRegular.robot,
               description:
-                  'Deliberately plain, so applicant-tracking software can parse it reliably. Its beauty is that a machine can read every line.',
+                  'Clean and structured so applicant-tracking software can parse it reliably, with a refined hierarchy and a highlight of the portfolio links.',
               points: [
-                'Single column, no tables, no graphics',
+                'Single column, no tables, no images',
                 'Standard fonts and conventional headings',
+                if (_info.showHighlights)
+                  'Portfolio, GitHub and LinkedIn highlighted at the top',
                 _info.atsNote,
               ],
             ),
